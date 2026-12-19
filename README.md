@@ -104,16 +104,21 @@ Raw_Data/             Original download (not committed)
 
 ## Key results
 
-| KPI | Value |
-|---|---|
-| Total bookings | 119,390 |
-| Cancellation rate | 37.0% |
-| Average daily rate (ADR) | 101.83 |
-| Estimated revenue | 42.72M |
-| Average stay length | 3.43 nights |
-| Average lead time | 104 days |
+Two bases appear in this project, so every figure below is labelled with the base it is computed on:
 
-**Headline insight:** more than a third of all bookings are cancelled, and the city hotel cancels at a markedly higher rate than the resort — which makes deposit policy the single highest-leverage decision in this business.
+- **All source bookings (119,390)** - the two source extracts exactly as delivered, before any cleaning.
+- **Cleaned bookings (86,637)** - after removing 31,994 exact duplicate rows and the rows that fail the three reject rules (no guests, negative ADR, zero nights). This is the base of `dw.FactBookings`, and the base every Power BI measure and the report use.
+
+| KPI | All source bookings (119,390) | Cleaned bookings (86,637) |
+|---|---|---|
+| Total bookings | 119,390 | 86,637 |
+| Cancellation rate | 37.0% | 27.68% |
+| Average daily rate (ADR) | 101.83 | 107.18 |
+| Estimated revenue | 42.72M | 34.45M |
+| Average stay length | 3.43 nights | 3.65 nights |
+| Average lead time | 104 days | 80.3 days |
+
+**Headline insight:** on the cleaned bookings the cancellation rate is 27.68%, a little over a quarter, and the city hotel cancels at a markedly higher rate than the resort (30.2% against 23.7%). Deposit policy is therefore the single highest-leverage decision in this business.
 
 ---
 
@@ -142,8 +147,8 @@ The package is **repeatable**: it clears staging before loading, loads dimension
 
 | # | Name | Student ID |
 |---|---|---|
-| 1 | Mohamed Hussein Gomaa Hussein | 931260079 |
-| 2 | Mohamed Essam Sadik Abdelhamid | 931260080 |
+| 1 | Mohamed Essam Sadik Abdelhamid | 931260080 |
+| 2 | Mohamed Hussein Gomaa Hussein | 931260079 |
 | 3 | Abdallah Hamada Thabet Ahmed | 931240206 |
 | 4 | Abdelaziz Ahmed Aziz Sanousi | 931240204 |
 | 5 | Basant Saleh Abdelsayed Riad *(Team Leader)* | 931240084 |
