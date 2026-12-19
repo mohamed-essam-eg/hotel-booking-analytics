@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+bin/
+obj/
+
+# Large raw data — download it from the source listed in the README
+Raw_Data/*.csv
+Raw_Data/*.zip
+
+# Power BI
+*.pbix~
+
+# Operating system
+Thumbs.db
+desktop.ini
+.DS_Store
