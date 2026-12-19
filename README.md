@@ -98,7 +98,6 @@ SSIS_Project/         SSIS solution (.sln) with the ETL package
 Power_BI/             Power BI report (.pbix), four pages
 Source_Files/         Source extracts read by the package
 Raw_Data/             Original download (not committed)
-Prepare_sources.py    Splits the combined file into one file per hotel
 ```
 
 ---
